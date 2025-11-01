@@ -1,0 +1,7 @@
+====================================================================
+| USERNAME | PASSWORD | WEBSITE / USE_CASE | SITE_USER | SITE_PASS | 
+====================================================================
+
+- they sign in with their username password into the app
+- they can:
+-- search through the database 

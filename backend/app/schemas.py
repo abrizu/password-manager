@@ -11,9 +11,11 @@ class UserOut(BaseModel):
         orm_mode = True
 
 class PasswordCreate(BaseModel):
-    site: str
     username: str
-    password: str  # plaintext from frontend
+    password: str
+    site: str
+    site_user: str
+    site_pass: str
 
 class PasswordOut(BaseModel):
     id: int
